@@ -14,13 +14,14 @@
       toàn bộ, và file HTML chính (ưu tiên cao nhất) luôn được thử cache
       độc lập với các CDN ngoài. */
 
-const CACHE = 'moneyflow-v44'; // ĐỔI số này mỗi lần lên version — nếu không, máy đã cài vẫn chạy bản cũ trong bộ nhớ đệm
-const APP_HTML = './moneyflow_V22_5.html'; // ĐỔI DÒNG NÀY khi lên version mới
+const CACHE = 'moneyflow-v45'; // ĐỔI số này mỗi lần lên version — nếu không, máy đã cài vẫn chạy bản cũ trong bộ nhớ đệm
+const APP_HTML = './moneyflow_V22_6.html'; // ĐỔI DÒNG NÀY khi lên version mới
 const ASSETS = [
   APP_HTML,
   'https://cdn.tailwindcss.com',
   'https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js',
   'https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js',
+  'https://cdn.jsdelivr.net/npm/jsqr@1.4.0/dist/jsQR.js',   // v22.6: đọc mã QR khi tải ảnh (máy không có BarcodeDetector) — cache để dùng offline
   'https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Inter:wght@400;500;600;700&display=swap'
 ];
 
